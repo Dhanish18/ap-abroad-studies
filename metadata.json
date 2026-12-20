@@ -1,0 +1,6 @@
+{
+  "name": "Global Pathway",
+  "description": "Abroad studies consultation, university admission placement, and visa assistance platform featuring interactive 3D visuals and scroll-linked storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
